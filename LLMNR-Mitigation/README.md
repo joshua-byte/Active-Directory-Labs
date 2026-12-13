@@ -37,12 +37,6 @@ Used Wireshark and `tcpdump` to monitor LLMNR traffic over UDP port `5355`.
 
 These results support the conclusion that LLMNR was disabled on the tested workstation.
 
-## Conclusion
-
-Disabling LLMNR reduces the risk of name-resolution poisoning by preventing the workstation from using LLMNR for hostname resolution.
-
-The mitigation was verified on a single Windows 10 workstation. Domain-wide enforcement and other name-resolution protocols were outside the scope of this project.
-
 ## Tools Used
 
 - Windows Group Policy
