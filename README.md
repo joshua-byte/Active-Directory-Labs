@@ -91,12 +91,6 @@ The repository separates concise project READMEs from detailed technical reports
 
 Refer to each project's directory for its available documentation and evidence.
 
-## Scope and Responsible Use
-
-All attack demonstrations are performed in an isolated, self-managed virtual lab for educational purposes.
-
-The techniques are intended to support defensive security learning, misconfiguration analysis, and remediation validation. Testing against systems or networks requires appropriate authorization.
-
 ## Repository Goals
 
 This project is intended to build practical understanding of:
