@@ -89,8 +89,6 @@ The repository separates concise project READMEs from detailed technical reports
 - **Detailed report:** Documents the assessment procedure, findings, impact, remediation, and verification where applicable.
 - **Evidence:** Contains relevant screenshots and supporting artifacts.
 
-Refer to each project's directory for its available documentation and evidence.
-
 ## Repository Goals
 
 This project is intended to build practical understanding of:
