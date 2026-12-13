@@ -75,6 +75,3 @@ See [`report/Kerberoasting_AD_Lab_Report.docx`](report/Kerberoasting_AD_Lab_Repo
 
 Publication-safe screenshots are in [`evidence/`](evidence/).
 
-## Disclaimer
-
-All testing documented here was performed against an isolated environment owned/controlled by the lab operator.
